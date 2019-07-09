@@ -1,13 +1,16 @@
 # Welcome to the OpencvGestureDetector wiki!
 
-Programming language: C++.
+### Programming language: 
+C++
 
-Library: OpenCL (Open Source Computer Vision).
+### Library: 
+OpenCV (Open Source Computer Vision).
 
-This module is required to detect hand gestures from a camera input. The outputs are the number of gestures detected and their respective bounding box.
+### Description:
+This module is required to detect hand gestures from a camera input using OpenCV. The outputs are the number of gestures detected and their respective bounding box.
 
-### Example of 1 hand gesture detected:
+_Example of 1 hand gesture detected:_
 ![1 Detected](/erchinoK/OpencvGestureDetector/blob/master/OpencvGestureDetector/Images/detected-1.jpg?raw=true)
 
-### Example of 2 hand gestures detected (one being a false positive):
+_Example of 2 hand gestures detected (one being a false positive):_
 ![2 Detected](/erchinoK/OpencvGestureDetector/blob/master/OpencvGestureDetector/Images/detected-2.jpg?raw=true)
