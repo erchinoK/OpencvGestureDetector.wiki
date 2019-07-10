@@ -7,6 +7,8 @@ C++
 OpenCV (Open Source Computer Vision).
 
 ### Description:
+Module for Dissertation 2018 - MsC. in Computing - Griffith College Dublin.
+
 This module is required to detect hand gestures from a camera input using OpenCV. The outputs are the number of gestures detected and their respective bounding box.
 
 View [source code](https://github.com/erchinoK/OpencvGestureDetector/blob/master/OpencvGestureDetector/OpencvGestureDetector.cpp).
