@@ -1,4 +1,4 @@
-# Welcome to the OpencvGestureDetector wiki!
+## Welcome to the OpencvGestureDetector wiki!
 
 ### Programming language: 
 C++
